@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -70,6 +70,15 @@ export default function Navbar() {
             </>
           )}
 
+          {user?.role === "ADMIN" && (
+            <Link
+              href="/admin/accounts"
+              className="rounded-lg border border-yellow-500 px-4 py-2.5 text-slate-800 transition hover:bg-yellow-50"
+            >
+              Manage Accounts
+            </Link>
+          )}
+
           {user ? (
             <>
               <span className="text-slate-600">
@@ -112,3 +121,4 @@ export default function Navbar() {
     </header>
   );
 }
+
