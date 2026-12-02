@@ -1,0 +1,14 @@
+# Campus Fair API - generated dependencies and build output
+/practice/campus-fair-api/**/node_modules/
+/practice/campus-fair-api/**/.next/
+/practice/campus-fair-api/**/dist/
+/practice/campus-fair-api/**/coverage/
+
+# Local environment files (keep example templates)
+/practice/campus-fair-api/**/.env
+/practice/campus-fair-api/**/.env.*
+!/practice/campus-fair-api/**/.env.example
+
+# Temporary working backups
+/practice/campus-fair-api/**/*.backup-*
+/practice/campus-fair-api/**/*.before-*
